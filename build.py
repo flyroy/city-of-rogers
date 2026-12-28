@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Builds site/index.html from data/ and sources/.  Run: python3 build.py
 import json, html, math, re, urllib.request, urllib.parse, os
-import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(globals().get('__file__','build.py'))))
 import org
 e=html.escape
 A=json.load(open('data/adopted.json'))
