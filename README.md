@@ -13,3 +13,5 @@ Not automatic:
 - People are not named unless listed in `BUSINESS_PEOPLE` in `sources/hearings/rules.py`.
 
 Problems and items waiting for a person are reported in the "Source health" issue.
+
+The Org chart tab is built by `org.py` from `data/org.json`. Those facts are kept by hand: re-check them after elections and each new budget book.

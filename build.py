@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # Builds site/index.html from data/ and sources/.  Run: python3 build.py
 import json, html, math, re, urllib.request, urllib.parse, os
+import sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import org
 e=html.escape
 A=json.load(open('data/adopted.json'))
 Y=['2021','2022','2023','2024','2025']
@@ -76,7 +78,7 @@ gaps=[
  ('2024: $25.6M transferred out',f'The May 2024 tornado. $8.5M was moved to a grant fund for debris removal and emergency work ({a(F(4414),"R24-40")}), and a further $12M for debris was on the {a(F(4413),"25 June 2024 agenda")}; no minutes found for that item. The rest includes the yearly health insurance transfer.'),
  ('2025: $10.1M transferred out',f'$4,780,258 moved to the FEMA grant fund for rebuilding costs above insurance payments ({a(F(5029),"R25-70")}). Most of the rest matches the health insurance transfer. In May 2026 $15.9M moved back from that grant fund to the General Fund ({a(F(5519),"R26-67")}).'),
  ('Capital spending far below the amended budget (2025: $5.4M of $30.0M)','The city’s year-start resolutions say payments for some approved items will not occur until the next year, so the money is carried over. $16.6M was also added in July 2025 (R25-71), including $12.4M for Fire Station #4 and $2.5M for Olive Street Park. No statement found that names delays as the cause.'),
- ('2025: grants $2.3M against $11.3M budgeted',f'$7,077,292 of Climate Pollution Reduction Grant revenue and spending was added to 2025 ({a(F(4814),"R25-22")}) and was budgeted again in 2026 as not received ({a(F(5310),"R26-29")}). No reason for the timing found.'),
+ ('2025: grants $2.3M against $11.3M budgeted',f'Climate Pollution Reduction Grant money was added to the 2025 budget ({a(F(4814),"R25-22")}) and budgeted again in 2026 as not received ({a(F(5310),"R26-29")}). The 2026 paper shows $8,762,272; the R25-22 minutes and the 2024 grant acceptance show $7,077,292. The 2025 audit lists no federal spending under this grant. No reason for the timing found.'),
  ('2025: Street Fund capital $3.7M of $21.2M',f'$14.2M of grant money was appropriated in February 2025, including $10.25M for the Poplar/13th Street project ({a(F(4756),"R25-24")}). About $8.3M of those contracts was still unpaid at year end (2025 audit, Note 14).'),
  ('2022: public safety $6.1M against $12.3M',f'$10M of federal ARPA money was used as revenue replacement; $8,996,703 of it paid 2022 police and fire wages that the General Fund had first paid ({a(F(3881),"R23-70")}). The audit does not itself link this to the gap.'),
  ('General government far below budget (2022: $11.8M of $24.7M)',f'Much of this is the energy and solar project: $12.2M was added in November 2021 ({a(F(1832),"R21-63")}), $14.0M was carried into 2022 and $11.8M was still being carried into 2023. No reason found for the pace of spending.'),
@@ -165,7 +167,7 @@ so+='<h2>Hearings and requests</h2><ul><li>'+a('https://rogersar.portal.civiccle
 so+='<h2>How to read this</h2><ul><li>Audits use the state’s regulatory basis (close to cash accounting), not full accrual accounting.</li><li>Adopted figures were read from each budget book’s summary page and checked against the page image.</li><li>Water Utilities and the Advertising and Promotion Commission are not included.</li><li>Other funds are not broken out year by year; the budget books cover only some of them.</li><li>General Fund “adopted” revenue includes transfers in; audited revenue does not.</li><li>Passage of the 2027 budget at the 8 December 2026 meeting is not yet confirmed from minutes. An independent site’s computer transcript of the city’s meeting video says the council adopted it 6–0 ('+a('https://rogers.myopenarkansas.org/meetings/2026-12-08-city-council-dec-8-2026-f94f3da4-11aa-4a6f-804a-8ba05eeb5954','OpenArkansas')+'). That is not an official record.</li><li>Who is asking: applicants and representatives are read by rule from agendas, minutes and staff reports. City staff are left out. Private people asking about their own home are not named. Land owners for plats come from the county parcel layer on the city map server.</li><li>Speakers at hearings are counted from the minutes, not named. “Against or with concerns” groups both, because the minutes often do.</li></ul>'
 
 pl=pl.replace('<h2>Recent requests</h2>',meetings.build.variances+'<h2>Recent requests</h2>')
-tabs=[('overview','Overview',ov),('budget','Budget vs Actual',bva),('planning','Planning',pl),('meetings','Meetings',mt),('rules','Rules',ru),('sources','Sources',so)]
+tabs=[('overview','Overview',ov),('org','Org chart',org.section()),('budget','Budget vs Actual',bva),('planning','Planning',pl),('meetings','Meetings',mt),('rules','Rules',ru),('sources','Sources',so)]
 T=open('template.html').read().replace('{{DATA}}',DATA).replace('{{ASOF}}',meetings.asof())
 T=T.replace('{{NAV}}',''.join(f'<button role="tab" data-t="{i}">{n}</button>' for i,n,_ in tabs)).replace('{{BODY}}',''.join(f'<section id="s-{i}" role="tabpanel">{c}</section>' for i,n,c in tabs))
 open('site/index.html','w').write(T); print(len(T),'bytes; mapped',n,'of',len(items)); print(meetings.build.stats)

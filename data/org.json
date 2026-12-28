@@ -1,0 +1,464 @@
+{
+ "checked": "27 December 2026",
+ "sources": {
+  "book": [
+   "2027 Budget, p.2–3",
+   "https://www.rogersar.gov/DocumentCenter/View/47062/2027-Budget#page=3"
+  ],
+  "code": [
+   "City Code",
+   "https://www.rogersar.gov/DocumentCenter/View/45559/"
+  ],
+  "law": [
+   "Arkansas Municipal League mayor–council guidebook (A.C.A. § 14-42-110)",
+   "https://static.ark.org/eeuploads/arml/MayorCouncil_Guidebook2019_05_WEB.pdf"
+  ],
+  "min23": [
+   "Council minutes, 14 Mar 2023",
+   "https://rogersar.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3671,plainText=false)"
+  ],
+  "d4": [
+   "Mayor’s office directory",
+   "https://www.rogersar.gov/Directory.aspx?did=4"
+  ],
+  "d6": [
+   "Adult Wellness directory",
+   "https://www.rogersar.gov/Directory.aspx?did=6"
+  ],
+  "d11": [
+   "Fire directory",
+   "https://www.rogersar.gov/Directory.aspx?did=11"
+  ],
+  "d14": [
+   "Museum directory",
+   "https://www.rogersar.gov/Directory.aspx?did=14"
+  ],
+  "d15": [
+   "Animal Shelter directory",
+   "https://www.rogersar.gov/Directory.aspx?did=15"
+  ],
+  "d17": [
+   "City Clerk directory",
+   "https://www.rogersar.gov/Directory.aspx?did=17"
+  ],
+  "d18": [
+   "Human Resources directory",
+   "https://www.rogersar.gov/Directory.aspx?did=18"
+  ],
+  "d19": [
+   "Police directory",
+   "https://www.rogersar.gov/Directory.aspx?did=19"
+  ],
+  "d21": [
+   "Parks directory",
+   "https://www.rogersar.gov/Directory.aspx?did=21"
+  ],
+  "d22": [
+   "Community Development directory",
+   "https://www.rogersar.gov/Directory.aspx?did=22"
+  ],
+  "d28": [
+   "Finance directory",
+   "https://www.rogersar.gov/Directory.aspx?did=28"
+  ],
+  "d42": [
+   "Recycling directory",
+   "https://www.rogersar.gov/Directory.aspx?did=42"
+  ],
+  "d45": [
+   "Airport directory",
+   "https://www.rogersar.gov/Directory.aspx?did=45"
+  ],
+  "d46": [
+   "Water Utilities directory",
+   "https://www.rogersar.gov/Directory.aspx?did=46"
+  ],
+  "d49": [
+   "Library directory",
+   "https://www.rogersar.gov/Directory.aspx?did=49"
+  ],
+  "d50": [
+   "Streets directory",
+   "https://www.rogersar.gov/Directory.aspx?did=50"
+  ],
+  "d51": [
+   "Legal directory",
+   "https://www.rogersar.gov/Directory.aspx?did=51"
+  ],
+  "d59": [
+   "Facilities directory",
+   "https://www.rogersar.gov/Directory.aspx?did=59"
+  ]
+ },
+ "roles": [
+  {
+   "id": "council",
+   "title": "City Council",
+   "who": "8 members, two per ward",
+   "to": "Voters (elected). Four-year terms.",
+   "does": "Passes ordinances, budgets and appropriations. Confirms some appointments. Can override the Mayor’s hiring or removal of a department head by two-thirds of all members.",
+   "src": [
+    "book",
+    "law"
+   ]
+  },
+  {
+   "id": "mayor",
+   "title": "Mayor",
+   "who": "Greg Hines",
+   "to": "Voters (elected). Term ends 31 Dec 2028.",
+   "does": "Chief executive. Prepares and runs the budget, appoints department heads and recommends board members.",
+   "src": [
+    "book",
+    "code",
+    "law"
+   ]
+  },
+  {
+   "id": "clerk",
+   "title": "City Clerk-Treasurer",
+   "who": "Jessica Rush",
+   "to": "Voters (elected). Four-year term; the council fills a vacancy.",
+   "does": "Keeps city records, ordinances and the seal. Clerk and treasurer were combined from 1 Jan 2017.",
+   "src": [
+    "book",
+    "code",
+    "d17"
+   ]
+  },
+  {
+   "id": "attorney",
+   "title": "City Attorney",
+   "who": "Andrew Hatfield",
+   "to": "Voters (elected). Four-year term.",
+   "does": "Advises the council at its meetings, reviews agendas, and performs duties the council assigns.",
+   "src": [
+    "book",
+    "code"
+   ]
+  },
+  {
+   "id": "judge",
+   "title": "District Judge",
+   "who": "Chris Griffin",
+   "to": "Voters (elected).",
+   "does": "Judge of the District Court. The court clerk is Dana Burk.",
+   "src": [
+    "book"
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Director of Finance",
+   "who": "Casey Wilhelm",
+   "to": "Mayor, as a department head. The City Council can also dismiss this director on its own by a two-thirds vote.",
+   "does": "Handles the city’s fiscal affairs not reserved to the Clerk-Treasurer.",
+   "src": [
+    "book",
+    "code",
+    "d28"
+   ]
+  },
+  {
+   "id": "staffatty",
+   "title": "Senior Staff Attorney",
+   "who": "John M. Pesek",
+   "to": "Mayor (City Code).",
+   "does": "Runs the legal department, advises city officials and departments, prosecutes city cases, reviews contracts. Council packets for 2025–2026 also give Terri Dost this title.",
+   "src": [
+    "book",
+    "code",
+    "d51"
+   ]
+  },
+  {
+   "id": "police",
+   "title": "Police Chief",
+   "who": "Jonathan Best",
+   "to": "Mayor, who appoints and may remove the chief.",
+   "does": "Runs the police department, including code enforcement officers.",
+   "src": [
+    "book",
+    "code",
+    "d19"
+   ]
+  },
+  {
+   "id": "fire",
+   "title": "Fire Chief",
+   "who": "William Hyde",
+   "to": "Mayor, who appoints the chief. For ambulance service the code also names the council and its public safety committee as supervisors.",
+   "does": "Runs fire and emergency medical services. The chief building official reports to this office.",
+   "src": [
+    "book",
+    "code",
+    "d11"
+   ]
+  },
+  {
+   "id": "cd",
+   "title": "Community Development Director",
+   "who": "John McCurdy",
+   "to": "Mayor (city org chart).",
+   "does": "Planning and engineering. Deputy directors: Joe Rexwinkle (planning) and Lance Jobe (engineering).",
+   "src": [
+    "book",
+    "d22"
+   ]
+  },
+  {
+   "id": "parks",
+   "title": "Parks and Recreation Director",
+   "who": "Quinton Harris",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d21"
+   ]
+  },
+  {
+   "id": "street",
+   "title": "Street Superintendent",
+   "who": "Frankie Guyll",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d50"
+   ]
+  },
+  {
+   "id": "hr",
+   "title": "Human Resources and Development Director",
+   "who": "Thomas Dunlap",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d18"
+   ]
+  },
+  {
+   "id": "it",
+   "title": "Information Technology Director",
+   "who": "Ryan Breese",
+   "to": "Mayor (city org chart).",
+   "does": "Name taken from council minutes of 2023; not confirmed for 2027.",
+   "src": [
+    "book",
+    "min23"
+   ]
+  },
+  {
+   "id": "facilities",
+   "title": "Facilities Development Manager",
+   "who": "David Hook",
+   "to": "Mayor (city org chart).",
+   "does": "Some council papers call this post Facilities Development Director.",
+   "src": [
+    "book",
+    "d59"
+   ]
+  },
+  {
+   "id": "pr",
+   "title": "Public Relations Manager",
+   "who": "Peter Masonis",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d4"
+   ]
+  },
+  {
+   "id": "assistant",
+   "title": "Executive Assistant to the Mayor",
+   "who": "Lesley Fry",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d4"
+   ]
+  },
+  {
+   "id": "airport",
+   "title": "Airport Director",
+   "who": "David Krutsch",
+   "to": "Mayor (city org chart).",
+   "does": "The staff directory calls this post Airport Manager. An airport commission is appointed by the Mayor and confirmed by the council.",
+   "src": [
+    "book",
+    "code",
+    "d45"
+   ]
+  },
+  {
+   "id": "library",
+   "title": "Library Director",
+   "who": "Hannah Milligan",
+   "to": "Mayor (city org chart).",
+   "does": "A seven-member library board, appointed by the Mayor with council approval, has advisory duties.",
+   "src": [
+    "book",
+    "code",
+    "d49"
+   ]
+  },
+  {
+   "id": "museum",
+   "title": "Museum Director",
+   "who": "Serena Barnett",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d14"
+   ]
+  },
+  {
+   "id": "wellness",
+   "title": "Adult Wellness Center Director",
+   "who": "Lesli Ossenfort",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d6"
+   ]
+  },
+  {
+   "id": "animal",
+   "title": "Animal Services Director",
+   "who": "Matt Colston",
+   "to": "Mayor, who appoints the director.",
+   "does": "Animal control and the animal shelter.",
+   "src": [
+    "book",
+    "code",
+    "d15"
+   ]
+  },
+  {
+   "id": "recycling",
+   "title": "Recycling Superintendent",
+   "who": "Jerrold Haley",
+   "to": "Mayor (city org chart).",
+   "does": "",
+   "src": [
+    "book",
+    "d42"
+   ]
+  },
+  {
+   "id": "building",
+   "title": "Chief Building Official (not on the city chart)",
+   "who": "John Vanatta",
+   "to": "Fire Chief or the chief’s designee (City Code).",
+   "does": "Oversees building inspections and building codes. Designated by the Mayor.",
+   "src": [
+    "code",
+    "d11"
+   ]
+  },
+  {
+   "id": "rwu",
+   "title": "Rogers Water Utilities (not on the city chart)",
+   "who": "Superintendent Brent Dobler; Controller Jered Sigmon",
+   "to": "Not stated in the pages read for this tab.",
+   "does": "Water and sewer utility. It has its own commission and controller.",
+   "src": [
+    "code",
+    "d46"
+   ]
+  }
+ ],
+ "comptroller": [
+  "The city has no comptroller. The council repealed that division of the City Code on 22 March 2016 (Ord. 16-27).",
+  "The finance work is done by the Director of Finance, Casey Wilhelm, who reports to Mayor Greg Hines. The City Council can also dismiss the director by a two-thirds vote.",
+  "The one controller found is at Rogers Water Utilities: Jered Sigmon."
+ ],
+ "elected": [
+  "council",
+  "attorney",
+  "clerk",
+  "mayor",
+  "judge"
+ ],
+ "departments": [
+  "assistant",
+  "finance",
+  "staffatty",
+  "hr",
+  "pr",
+  "facilities",
+  "police",
+  "fire",
+  "cd",
+  "parks",
+  "library",
+  "it",
+  "museum",
+  "wellness",
+  "animal",
+  "street",
+  "recycling",
+  "airport"
+ ],
+ "other": [
+  "building",
+  "rwu"
+ ],
+ "council": [
+  [
+   1,
+   1,
+   "Mandy Brashear",
+   "Mallory Sanders"
+  ],
+  [
+   1,
+   2,
+   "Betsy Reithemeyer",
+   "Betsy Reithemeyer"
+  ],
+  [
+   2,
+   1,
+   "Gary Townzen",
+   "Kevin Jensen"
+  ],
+  [
+   2,
+   2,
+   "Marge Wolf",
+   "Marge Wolf"
+  ],
+  [
+   3,
+   1,
+   "Clay Kendall",
+   "Mark Bariloa"
+  ],
+  [
+   3,
+   2,
+   "Hayes Minor",
+   "Hayes Minor"
+  ],
+  [
+   4,
+   1,
+   "Barney Hayes",
+   "Cyndall Hill"
+  ],
+  [
+   4,
+   2,
+   "Roger Surly",
+   "Roger Surly"
+  ]
+ ]
+}
