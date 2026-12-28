@@ -88,6 +88,66 @@
   "d59": [
    "Facilities directory",
    "https://www.rogersar.gov/Directory.aspx?did=59"
+  ],
+  "mayorpage": [
+   "Mayor’s Office page",
+   "https://www.rogersar.gov/738/Mayors-Office"
+  ],
+  "councilpage": [
+   "City Council page",
+   "https://www.rogersar.gov/413/City-Council"
+  ],
+  "pay24": [
+   "Arkansas Democrat-Gazette, 3 Dec 2024",
+   "https://www.arkansasonline.com/news/2024/dec/03/wolf-minor-win-seats-on-rogers-city-council-in/"
+  ],
+  "atty19": [
+   "Democrat-Gazette, 12 Dec 2019",
+   "https://www.nwaonline.com/news/2019/dec/12/rogers-council-approves-raises-for-elec/"
+  ],
+  "clerk19": [
+   "Ord. 19-69 (12 Nov 2019)",
+   "https://www.rogersar.gov//AgendaCenter/ViewFile/Agenda/_11122019-848"
+  ],
+  "judgepay": [
+   "State pay commission report, Oct 2026",
+   "https://www.arkansasonline.com/news/2026/oct/12/independent-commission-gives-pay-raises-to/"
+  ],
+  "judgebio": [
+   "Ballotpedia: Chris Griffin",
+   "https://ballotpedia.org/Chris_Griffin_(Arkansas)"
+  ],
+  "am80": [
+   "Arkansas Constitution, Amendment 80",
+   "https://law.justia.com/constitution/arkansas/amendments/amendment-80/"
+  ],
+  "filing": [
+   "Benton County 2026 municipal filings",
+   "https://bentoncountyar.gov/vote/wp-content/documents/sites/37/2026/08/2026-MUNICIPAL-PETITION-FILINGS.pdf"
+  ],
+  "fire13": [
+   "Fire Department report, 2013",
+   "https://www.rogersar.gov//Archive/ViewFile/Item/326"
+  ],
+  "min17": [
+   "Council minutes, 28 Mar 2017",
+   "https://www.rogersar.gov//AgendaCenter/ViewFile/Minutes/_03282017-505"
+  ],
+  "vac23": [
+   "KNWA: Ward 4 appointment, June 2023",
+   "https://www.nwahomepage.com/news/rogers-city-council-selects-new-member-for-ward-4/"
+  ],
+  "ad": [
+   "Police Chief job ad",
+   "https://www.calea.org/job-postings/chief-police-rogers-arkansas"
+  ],
+  "raise": [
+   "Axios, 2027 budget",
+   "https://www.axios.com/local/nw-arkansas/2026/12/15/rogers-budget-2027"
+  ],
+  "min19": [
+   "Council minutes, 12 Mar 2019",
+   "https://www.rogersar.gov//AgendaCenter/ViewFile/Minutes/_03122019-744"
   ]
  },
  "roles": [
@@ -95,57 +155,88 @@
    "id": "council",
    "title": "City Council",
    "who": "8 members, two per ward",
-   "to": "Voters (elected). Four-year terms.",
+   "to": "Voters.",
    "does": "Passes ordinances, budgets and appropriations. Confirms some appointments. Can override the Mayor’s hiring or removal of a department head by two-thirds of all members.",
    "src": [
     "book",
-    "law"
-   ]
+    "law",
+    "councilpage",
+    "pay24"
+   ],
+   "by": "Voters",
+   "term": "Four years, staggered: Position 2 seats run 2025–2028; Position 1 seats start a new term on 1 Jan 2027. See the council table.",
+   "pay": "$14,580 a year each (2024)",
+   "box": "$14,580 each (2024)"
   },
   {
    "id": "mayor",
    "title": "Mayor",
    "who": "Greg Hines",
-   "to": "Voters (elected). Term ends 31 Dec 2028.",
+   "to": "Voters.",
    "does": "Chief executive. Prepares and runs the budget, appoints department heads and recommends board members.",
    "src": [
     "book",
     "code",
-    "law"
-   ]
+    "law",
+    "mayorpage",
+    "pay24"
+   ],
+   "by": "Voters",
+   "term": "4th term: 1 Jan 2025 to 31 Dec 2028. Mayor since 1 Jan 2011.",
+   "pay": "$173,409.60 a year (2024)",
+   "box": "$173,410 (2024)"
   },
   {
    "id": "clerk",
    "title": "City Clerk-Treasurer",
    "who": "Jessica Rush",
-   "to": "Voters (elected). Four-year term; the council fills a vacancy.",
+   "to": "Voters; the council fills a vacancy.",
    "does": "Keeps city records, ordinances and the seal. Clerk and treasurer were combined from 1 Jan 2017.",
    "src": [
     "book",
     "code",
-    "d17"
-   ]
+    "d17",
+    "clerk19",
+    "councilpage"
+   ],
+   "by": "Voters",
+   "term": "Current term 2025–2028. In office since at least January 2020; number of terms not confirmed.",
+   "pay": "$15,600 a year, part-time (set in 2019; no later change found)",
+   "box": "$15,600 (set 2019)"
   },
   {
    "id": "attorney",
    "title": "City Attorney",
    "who": "Andrew Hatfield",
-   "to": "Voters (elected). Four-year term.",
+   "to": "Voters.",
    "does": "Advises the council at its meetings, reviews agendas, and performs duties the council assigns.",
    "src": [
     "book",
-    "code"
-   ]
+    "code",
+    "filing",
+    "atty19"
+   ],
+   "by": "Voters",
+   "term": "2027–2030 term starts 1 Jan 2027 (current term ends 31 Dec 2026). City attorney since 2017; by the four-year cycle this is his third full term.",
+   "pay": "$15,600 a year ($1,300 a month), part-time (2020; no later figure found)",
+   "box": "$15,600 (2020)"
   },
   {
    "id": "judge",
    "title": "District Judge",
    "who": "Chris Griffin",
-   "to": "Voters (elected).",
+   "to": "Voters.",
    "does": "Judge of the District Court. The court clerk is Dana Burk.",
    "src": [
-    "book"
-   ]
+    "book",
+    "judgebio",
+    "am80",
+    "judgepay"
+   ],
+   "by": "Voters",
+   "term": "Third term by the four-year cycle: 2025–2028. Judge since 2017.",
+   "pay": "$184,300 (2026), $187,986 (2027). State district judge: set by a state commission, paid by the state.",
+   "box": "$187,986 (2027, state)"
   },
   {
    "id": "finance",
@@ -156,8 +247,12 @@
    "src": [
     "book",
     "code",
-    "d28"
-   ]
+    "d28",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "staffatty",
@@ -168,8 +263,12 @@
    "src": [
     "book",
     "code",
-    "d51"
-   ]
+    "d51",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "police",
@@ -180,8 +279,13 @@
    "src": [
     "book",
     "code",
-    "d19"
-   ]
+    "d19",
+    "law",
+    "ad"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Current pay not confirmed. The job ad when the post was last open (before 2022) started at $117,000.",
+   "box": "pay not confirmed"
   },
   {
    "id": "fire",
@@ -192,8 +296,12 @@
    "src": [
     "book",
     "code",
-    "d11"
-   ]
+    "d11",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "cd",
@@ -203,8 +311,12 @@
    "does": "Planning and engineering. Deputy directors: Joe Rexwinkle (planning) and Lance Jobe (engineering).",
    "src": [
     "book",
-    "d22"
-   ]
+    "d22",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "parks",
@@ -214,8 +326,12 @@
    "does": "",
    "src": [
     "book",
-    "d21"
-   ]
+    "d21",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "street",
@@ -225,8 +341,12 @@
    "does": "",
    "src": [
     "book",
-    "d50"
-   ]
+    "d50",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "hr",
@@ -236,8 +356,12 @@
    "does": "",
    "src": [
     "book",
-    "d18"
-   ]
+    "d18",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "it",
@@ -247,8 +371,12 @@
    "does": "Name taken from council minutes of 2023; not confirmed for 2027.",
    "src": [
     "book",
-    "min23"
-   ]
+    "min23",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "facilities",
@@ -258,8 +386,12 @@
    "does": "Some council papers call this post Facilities Development Director.",
    "src": [
     "book",
-    "d59"
-   ]
+    "d59",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "pr",
@@ -270,7 +402,10 @@
    "src": [
     "book",
     "d4"
-   ]
+   ],
+   "by": "Mayor’s office (city chart). No written hiring rule found.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "assistant",
@@ -281,19 +416,25 @@
    "src": [
     "book",
     "d4"
-   ]
+   ],
+   "by": "Mayor’s office (city chart). No written hiring rule found.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "airport",
    "title": "Airport Director",
    "who": "David Krutsch",
-   "to": "Mayor (city org chart).",
-   "does": "The staff directory calls this post Airport Manager. An airport commission is appointed by the Mayor and confirmed by the council.",
+   "to": "Airport Commission appoints; the city chart places the post under the Mayor.",
+   "does": "The staff directory calls this post Airport Manager. The Mayor appoints the airport commission and the council confirms it.",
    "src": [
     "book",
     "code",
     "d45"
-   ]
+   ],
+   "by": "Airport Commission, with City Council approval (City Code §8-92).",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "library",
@@ -304,8 +445,12 @@
    "src": [
     "book",
     "code",
-    "d49"
-   ]
+    "d49",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "museum",
@@ -315,8 +460,12 @@
    "does": "",
    "src": [
     "book",
-    "d14"
-   ]
+    "d14",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "wellness",
@@ -326,8 +475,12 @@
    "does": "",
    "src": [
     "book",
-    "d6"
-   ]
+    "d6",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "animal",
@@ -338,8 +491,12 @@
    "src": [
     "book",
     "code",
-    "d15"
-   ]
+    "d15",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "recycling",
@@ -349,8 +506,12 @@
    "does": "",
    "src": [
     "book",
-    "d42"
-   ]
+    "d42",
+    "law"
+   ],
+   "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "building",
@@ -361,7 +522,10 @@
    "src": [
     "code",
     "d11"
-   ]
+   ],
+   "by": "Designated by the Mayor (City Code).",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   },
   {
    "id": "rwu",
@@ -372,7 +536,10 @@
    "src": [
     "code",
     "d46"
-   ]
+   ],
+   "by": "Superintendent: Water Utilities commission (City Code). Controller: not stated.",
+   "pay": "Not confirmed",
+   "box": "pay not confirmed"
   }
  ],
  "comptroller": [
@@ -416,49 +583,77 @@
    1,
    1,
    "Mandy Brashear",
-   "Mallory Sanders"
+   "Since at least 2019",
+   "Mallory Sanders",
+   "First term: 2027–2030"
   ],
   [
    1,
    2,
    "Betsy Reithemeyer",
-   "Betsy Reithemeyer"
+   "Since at least 2013; current term 2025–2028",
+   "Betsy Reithemeyer",
+   "Same term to 2028"
   ],
   [
    2,
    1,
    "Gary Townzen",
-   "Kevin Jensen"
+   "Since at least 2013",
+   "Kevin Jensen",
+   "New term: 2027–2030"
   ],
   [
    2,
    2,
    "Marge Wolf",
-   "Marge Wolf"
+   "Since 2010; current term 2025–2028",
+   "Marge Wolf",
+   "Same term to 2028"
   ],
   [
    3,
    1,
    "Clay Kendall",
-   "Mark Bariloa"
+   "Since at least 2013",
+   "Mark Bariola",
+   "New term: 2027–2030"
   ],
   [
    3,
    2,
    "Hayes Minor",
-   "Hayes Minor"
+   "First term: 2025–2028",
+   "Hayes Minor",
+   "Same term to 2028"
   ],
   [
    4,
    1,
    "Barney Hayes",
-   "Cyndall Hill"
+   "Appointed 2017",
+   "Cyndall Hill",
+   "First term: 2027–2030"
   ],
   [
    4,
    2,
    "Roger Surly",
-   "Roger Surly"
+   "Appointed June 2023; first elected term 2025–2028",
+   "Roger Surly",
+   "Same term to 2028"
   ]
- ]
+ ],
+ "elected_note": "Term limits: none found. The City Code and Amendment 80 set four-year terms for these offices and state no limit.",
+ "pay_note": "The city budget gives only department totals, so most individual salaries are not confirmed here. Arkansas public-records law covers them; ask the Human Resources Department. For 2027, staff get a 3.6% cost-of-living raise and up to 1% merit.",
+ "council_src": [
+  "book",
+  "filing",
+  "pay24",
+  "fire13",
+  "min19",
+  "min17",
+  "vac23"
+ ],
+ "council_note": "The budget book prints “Bariloa”; the county filing spells it Bariola."
 }
