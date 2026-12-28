@@ -9,7 +9,7 @@ R={r['id']:r for r in O['roles']}
 def _box(i):
     r=R[i]
     return (f'<button type="button" class="ob" onclick="var d=document.getElementById(\'r-{i}\');d.open=true;d.scrollIntoView()">'
-            f'<b>{e(r["title"])}</b><span>{e(r["who"])}</span><span>{e(r["box"])}</span></button>')
+            f'<b>{e(r["title"])}</b><span>{e(r["who"])}</span>{"".join(f"<span>{e(x)}</span>" for x in (r["box"] if isinstance(r["box"],list) else [r["box"]]))}</button>')
 
 def _table(head,rows):
     return ('<div class="scroll"><table class="stack"><thead><tr>'+''.join(f'<th>{e(c)}</th>' for c in head)+'</tr></thead><tbody>'
@@ -22,6 +22,7 @@ def section():
     h+='<div class="org"><div class="ob top"><b>Citizens (voters)</b></div><p class="ol">elect</p>'
     h+='<div class="row">'+''.join(_box(i) for i in O['elected'])+'</div>'
     h+='<p class="ol">Departments under the Mayor</p><div class="row dep">'+''.join(_box(i) for i in O['departments'])+'</div></div>'
+    h+=f'<p class="note">{e(O["chart_note"])}</p>'
     h+='<h2>Elected: term and pay</h2><p>'+e(O['elected_note'])+'</p>'
     h+=_table(['Office','Name','Term','Pay'],[(R[i]['title'],R[i]['who'],R[i]['term'],R[i]['pay']) for i in ['mayor','council','clerk','attorney','judge']])
     h+='<h2>City Council</h2>'+_table(['Ward','Position','To 31 Dec 2026','Time in office','From 1 Jan 2027','Term'],O['council'])

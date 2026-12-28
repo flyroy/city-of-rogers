@@ -148,6 +148,10 @@
   "min19": [
    "Council minutes, 12 Mar 2019",
    "https://www.rogersar.gov//AgendaCenter/ViewFile/Minutes/_03122019-744"
+  ],
+  "atty16": [
+   "Democrat-Gazette, 11 Nov 2016",
+   "https://www.arkansasonline.com/news/2016/nov/11/rogers-runoff-election-to-decide-ward-3/"
   ]
  },
  "roles": [
@@ -166,7 +170,14 @@
    "by": "Voters",
    "term": "Four years, staggered: Position 2 seats run 2025–2028; Position 1 seats start a new term on 1 Jan 2027. See the council table.",
    "pay": "$14,580 a year each (2024)",
-   "box": "$14,580 each (2024)"
+   "box": [
+    "Terms served, with the current one:",
+    "Brashear 2+ · Reithemeyer 4+",
+    "Townzen 4+ · Wolf 4+",
+    "Kendall 4+ · Minor 1",
+    "Hayes 3 · Surly 2",
+    "$14,580 each (2024)"
+   ]
   },
   {
    "id": "mayor",
@@ -184,7 +195,10 @@
    "by": "Voters",
    "term": "4th term: 1 Jan 2025 to 31 Dec 2028. Mayor since 1 Jan 2011.",
    "pay": "$173,409.60 a year (2024)",
-   "box": "$173,410 (2024)"
+   "box": [
+    "4th term",
+    "$173,410 (2024)"
+   ]
   },
   {
    "id": "clerk",
@@ -202,7 +216,10 @@
    "by": "Voters",
    "term": "Current term 2025–2028. In office since at least January 2020; number of terms not confirmed.",
    "pay": "$15,600 a year, part-time (set in 2019; no later change found)",
-   "box": "$15,600 (set 2019)"
+   "box": [
+    "2nd term or later",
+    "$15,600 (set 2019)"
+   ]
   },
   {
    "id": "attorney",
@@ -214,12 +231,16 @@
     "book",
     "code",
     "filing",
-    "atty19"
+    "atty19",
+    "atty16"
    ],
    "by": "Voters",
-   "term": "2027–2030 term starts 1 Jan 2027 (current term ends 31 Dec 2026). City attorney since 2017; by the four-year cycle this is his third full term.",
+   "term": "3rd term: 2023–2026. A 4th starts 1 Jan 2027 (2027–2030). Elected in November 2016.",
    "pay": "$15,600 a year ($1,300 a month), part-time (2020; no later figure found)",
-   "box": "$15,600 (2020)"
+   "box": [
+    "3rd term; 4th from 2027",
+    "$15,600 (2020)"
+   ]
   },
   {
    "id": "judge",
@@ -236,7 +257,10 @@
    "by": "Voters",
    "term": "Third term by the four-year cycle: 2025–2028. Judge since 2017.",
    "pay": "$184,300 (2026), $187,986 (2027). State district judge: set by a state commission, paid by the state.",
-   "box": "$187,986 (2027, state)"
+   "box": [
+    "3rd term",
+    "$187,986 (2027, state)"
+   ]
   },
   {
    "id": "finance",
@@ -252,7 +276,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "staffatty",
@@ -268,7 +295,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "police",
@@ -285,7 +315,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Current pay not confirmed. The job ad when the post was last open (before 2022) started at $117,000.",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "fire",
@@ -301,7 +334,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "cd",
@@ -316,7 +352,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "parks",
@@ -331,7 +370,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "street",
@@ -346,7 +388,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "hr",
@@ -361,7 +406,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "it",
@@ -376,7 +424,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "facilities",
@@ -391,7 +442,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "pr",
@@ -405,7 +459,10 @@
    ],
    "by": "Mayor’s office (city chart). No written hiring rule found.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "assistant",
@@ -419,7 +476,10 @@
    ],
    "by": "Mayor’s office (city chart). No written hiring rule found.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "airport",
@@ -434,7 +494,10 @@
    ],
    "by": "Airport Commission, with City Council approval (City Code §8-92).",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "library",
@@ -450,7 +513,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "museum",
@@ -465,7 +531,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "wellness",
@@ -480,7 +549,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "animal",
@@ -496,7 +568,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "recycling",
@@ -511,7 +586,10 @@
    ],
    "by": "Mayor, as a department head (state law). The council can override by a two-thirds vote.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "building",
@@ -525,7 +603,10 @@
    ],
    "by": "Designated by the Mayor (City Code).",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   },
   {
    "id": "rwu",
@@ -539,7 +620,10 @@
    ],
    "by": "Superintendent: Water Utilities commission (City Code). Controller: not stated.",
    "pay": "Not confirmed",
-   "box": "pay not confirmed"
+   "box": [
+    "hired, no terms",
+    "pay not confirmed"
+   ]
   }
  ],
  "comptroller": [
@@ -655,5 +739,6 @@
   "min17",
   "vac23"
  ],
- "council_note": "The budget book prints “Bariloa”; the county filing spells it Bariola."
+ "council_note": "The budget book prints “Bariloa”; the county filing spells it Bariola.",
+ "chart_note": "Terms are counted from the four-year election cycle and the records linked below, including the current term and any part term. “+” means at least that many."
 }
