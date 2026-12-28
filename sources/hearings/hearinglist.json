@@ -1,0 +1,74 @@
+{
+ "RZ26-00448": {
+  "name": "Rogers Airport Rezone",
+  "place": "18-05074-000, 02-00643-010, 18-05078-000",
+  "body": "Planning Commission",
+  "date": "2026-09-01",
+  "outcome": "",
+  "text": "Staff recommends tabling this item to the first date after adoption of the revised Future Land Use Map"
+ },
+ "SDP26-0232": {
+  "name": "Wireless Cell Tower Stoney Brook",
+  "place": "6800 W. Price Alley Drive",
+  "body": "Planning Commission",
+  "date": "2026-11-17",
+  "outcome": "Approved",
+  "text": "Approve with the condition that the tower be revised to a standard cellular monopole"
+ },
+ "RZ26-00162": {
+  "name": "Pier 6 Rezone",
+  "place": "02-02087-480",
+  "body": "Planning Commission",
+  "date": "2026-11-17",
+  "outcome": "Approved",
+  "text": "Approved the request with the modified exhibit. Scheduled for 12/8 City Council Meeting"
+ },
+ "SGN26-0616": {
+  "name": "Generations Bank CSP",
+  "place": "3503 S. 55th Street",
+  "body": "Planning Commission",
+  "date": "2026-11-17",
+  "outcome": "Approved",
+  "text": "Approve as presented"
+ },
+ "VAR26-0613": {
+  "name": "Southern Pipe & Supply Sign Variance",
+  "place": "115 W. Linden Street",
+  "body": "Board of Adjustment",
+  "date": "2026-11-17",
+  "outcome": "Approved",
+  "text": "Approve as presented"
+ },
+ "RZ26-00721": {
+  "name": "PAV Holdings, LLC Rezone",
+  "place": "4007 W. Arapaho Dr. (02-01671-022 & 02-01-01671-032)",
+  "body": "Planning Commission",
+  "date": "2026-12-01",
+  "outcome": "Recommended to City Council",
+  "text": "Recommended to City Council Meeting 12/8/26"
+ },
+ "VAR26-0736": {
+  "name": "Mercy Sign Variance",
+  "place": "500 S. 52nd Street",
+  "body": "Board of Adjustment",
+  "date": "2027-01-05",
+  "outcome": "",
+  "text": ""
+ },
+ "VAR26-0705": {
+  "name": "Telsa Sign Variance",
+  "place": "701 W. Hudson Road",
+  "body": "Board of Adjustment",
+  "date": "2027-01-05",
+  "outcome": "",
+  "text": ""
+ },
+ "COA26-0735": {
+  "name": "Signature Bank-ATM",
+  "place": "114 S. 1st Street",
+  "body": "Historic District Commission",
+  "date": "2027-01-05",
+  "outcome": "",
+  "text": ""
+ }
+}

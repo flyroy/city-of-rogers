@@ -1,0 +1,328 @@
+{
+ "UPPER(PH_ADD)='4033 W GARRETT RD'": [
+  {
+   "id": "02-14175-400",
+   "add": "4033 W GARRETT RD",
+   "owner": "PRIVATE"
+  }
+ ],
+ "UPPER(PH_ADD)='401 S 40TH ST'": [],
+ "UPPER(PH_ADD)='4033 W GARRET RD'": [],
+ "UPPER(PH_ADD)='1209 W OLIVE ST'": [
+  {
+   "id": "02-00765-002",
+   "add": "1209 W OLIVE ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "UPPER(PH_ADD)='1900 S 8TH ST'": [
+  {
+   "id": "02-01914-000",
+   "add": "1900 S 8TH ST",
+   "owner": "J & V VENTURES LLC"
+  }
+ ],
+ "PARCELID='02-05797-000'": [
+  {
+   "id": "02-05797-000",
+   "add": "W MULBERRY ST",
+   "owner": "TRAILBORNE DEVELOPMENT LLC"
+  }
+ ],
+ "UPPER(PH_ADD)='3300 S JB HUNT DR'": [],
+ "PARCELID='02-04242-000'": [
+  {
+   "id": "02-04242-000",
+   "add": "S B ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "UPPER(PH_ADD)='2810 W SIMMONS LN'": [
+  {
+   "id": "02-03714-000",
+   "add": "2810 W SIMMONS LN",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-00861-087'": [
+  {
+   "id": "02-00861-087",
+   "add": "303 S PROMENADE BLVD",
+   "owner": "7TH OF SEPTEMBER LLC"
+  }
+ ],
+ "PARCELID='02-02129-001'": [
+  {
+   "id": "02-02129-001",
+   "add": "W HUDSON RD",
+   "owner": "POK RESORT LLC"
+  }
+ ],
+ "UPPER(PH_ADD)='3501 S POPE RD'": [
+  {
+   "id": "02-11153-001",
+   "add": "3501 S POPE RD",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-00928-000'": [
+  {
+   "id": "02-00928-000",
+   "add": "511 N DIXIELAND RD",
+   "owner": "ROGERS PUBLIC SCHOOL DISTRICT 30"
+  }
+ ],
+ "PARCELID='02-10580-009'": [
+  {
+   "id": "02-10580-009",
+   "add": "W BEKAERT DR",
+   "owner": "ROGERS INDUSTRIAL DEVELOPMENT CORP"
+  }
+ ],
+ "PARCELID='02-00841-000'": [
+  {
+   "id": "02-00841-000",
+   "add": "1510 W EASY ST",
+   "owner": "J ALLEN INVESTMENTS LLC"
+  }
+ ],
+ "PARCELID='02-16160-002'": [
+  {
+   "id": "02-16160-002",
+   "add": "4301 S DIXIELAND RD",
+   "owner": "GOODWILL INDUSTRIES OF ARKANSAS INC"
+  }
+ ],
+ "PARCELID='02-00067-000'": [
+  {
+   "id": "02-00067-000",
+   "add": "N C ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-14353-000'": [
+  {
+   "id": "02-14353-000",
+   "add": "5537 S BELLVIEW RD",
+   "owner": "CLARK & NORTH LLC"
+  }
+ ],
+ "PARCELID='02-01495-000'": [
+  {
+   "id": "02-01495-000",
+   "add": "W NEW HOPE RD",
+   "owner": "ANDMARK WILLOW CREEK APARTMENT HOMES LLC"
+  }
+ ],
+ "PARCELID='02-00867-000'": [
+  {
+   "id": "02-00867-000",
+   "add": "N 24TH ST",
+   "owner": "OLIVE STREET APARTMENTS LLC"
+  }
+ ],
+ "PARCELID='02-00899-004'": [
+  {
+   "id": "02-00899-004",
+   "add": "S 34TH ST",
+   "owner": "RESORTMENTS NWA LLC"
+  }
+ ],
+ "PARCELID='02-07042-001'": [
+  {
+   "id": "02-07042-001",
+   "add": "990 W EASY ST",
+   "owner": "SANDERS INVESTMENTS 3 LLC"
+  }
+ ],
+ "PARCELID='02-00608-002'": [
+  {
+   "id": "02-00608-002",
+   "add": "S 1ST ST",
+   "owner": "LOKI LLC"
+  }
+ ],
+ "PARCELID='02-01671-100'": [
+  {
+   "id": "02-01671-100",
+   "add": "5501 W MADISON AVE",
+   "owner": "HOTEL VIN ROGERS LLC"
+  }
+ ],
+ "PARCELID='02-00757-000'": [
+  {
+   "id": "02-00757-000",
+   "add": "1315 N 13TH ST",
+   "owner": "ROGERS 13TH STREET PROPERTIES LLC"
+  }
+ ],
+ "UPPER(PH_ADD)='3320 W PAWNEE RD'": [],
+ "PARCELID='02-00893-002'": [
+  {
+   "id": "02-00893-002",
+   "add": "3614 W PERSIMMON ST",
+   "owner": "CEDAR 37 LLC"
+  }
+ ],
+ "UPPER(PH_ADD)='1014 S J ST'": [
+  {
+   "id": "02-00433-000",
+   "add": "1014 S J ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-00898-003'": [
+  {
+   "id": "02-00898-003",
+   "add": "2907 W CHATEAU DR",
+   "owner": "JW REAL ESTATE HOLDINGS LLC"
+  }
+ ],
+ "PARCELID='02-19287-002'": [
+  {
+   "id": "02-19287-002",
+   "add": "1800 S OSAGE SPRINGS DR",
+   "owner": "PINNACLE SPRINGS LLC"
+  }
+ ],
+ "PARCELID='02-01041-000'": [
+  {
+   "id": "02-01041-000",
+   "add": "305 S DIXIELAND RD",
+   "owner": "DIXIELAND DEV LLC"
+  }
+ ],
+ "PARCELID='02-22387-000'": [
+  {
+   "id": "02-22387-000",
+   "add": "1201 S PROMENADE BLVD",
+   "owner": "TRUE PARTNERS LLC"
+  }
+ ],
+ "PARCELID='02-14173-890'": [
+  {
+   "id": "02-14173-890",
+   "add": "W WALLIS RD & S RAINBOW RD",
+   "owner": "HHC HOMES LLC"
+  }
+ ],
+ "PARCELID='02-02087-363'": [
+  {
+   "id": "02-02087-363",
+   "add": "S 26TH ST",
+   "owner": "LURIN MF LAND ACQUISITION I LLC"
+  }
+ ],
+ "PARCELID='02-01694-050'": [
+  {
+   "id": "02-01694-050",
+   "add": "W GREEN ACRES RD",
+   "owner": "TECHNICAL PARK DEVELOPMENT GP LLC"
+  }
+ ],
+ "PARCELID='02-14356-001'": [
+  {
+   "id": "02-14356-001",
+   "add": "S BELLVIEW RD",
+   "owner": "SAVED BY THE BELLVIEW LLC"
+  }
+ ],
+ "PARCELID='02-01850-001'": [
+  {
+   "id": "02-01850-001",
+   "add": "2143 S 21ST ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-00861-113'": [
+  {
+   "id": "02-00861-113",
+   "add": "324 S 52ND ST",
+   "owner": "LCG HORSEBARN LAND INVESTORS LLC"
+  }
+ ],
+ "PARCELID='02-00861-114'": [
+  {
+   "id": "02-00861-114",
+   "add": "5421 W HORSEBARN LN",
+   "owner": "LCG HORSEBARN LAND INVESTORS LLC"
+  }
+ ],
+ "PARCELID='02-01712-040'": [
+  {
+   "id": "02-01712-040",
+   "add": "2430 S 26TH ST",
+   "owner": "PRESTWICK HOLDINGS LLC"
+  }
+ ],
+ "PARCELID='02-01712-030'": [
+  {
+   "id": "02-01712-030",
+   "add": "2428 S 26TH ST",
+   "owner": "PRESTWICK HOLDINGS LLC"
+  }
+ ],
+ "PARCELID='02-13193-000'": [
+  {
+   "id": "02-13193-000",
+   "add": "3625 S POPE RD",
+   "owner": "COTTAGE HOME XNA LLC"
+  }
+ ],
+ "PARCELID='02-13194-000'": [
+  {
+   "id": "02-13194-000",
+   "add": "3835 S POPE RD",
+   "owner": "COTTAGE HOME XNA LLC"
+  }
+ ],
+ "PARCELID='02-01671-129'": [
+  {
+   "id": "02-01671-129",
+   "add": "3901 S POPE RD",
+   "owner": "COTTAGE HOME XNA LLC"
+  }
+ ],
+ "PARCELID='02-01671-128'": [
+  {
+   "id": "02-01671-128",
+   "add": "S POPE RD",
+   "owner": "COTTAGE HOME XNA LLC"
+  }
+ ],
+ "PARCELID='02-01671-131'": [
+  {
+   "id": "02-01671-131",
+   "add": "S POPE RD",
+   "owner": "COTTAGE HOME XNA LLC"
+  }
+ ],
+ "PARCELID='02-01507-000'": [
+  {
+   "id": "02-01507-000",
+   "add": "1601 S 8TH ST",
+   "owner": "KRISHNA HOLDINGS LLC"
+  }
+ ],
+ "PARCELID='02-02710-000'": [
+  {
+   "id": "02-02710-000",
+   "add": "209 W LOCUST ST",
+   "owner": "PRIVATE"
+  }
+ ],
+ "PARCELID='02-01671-022'": [
+  {
+   "id": "02-01671-022",
+   "add": "W ARAPAHO DR",
+   "owner": "PAV HOLDINGS LLC"
+  }
+ ],
+ "PARCELID='02-01671-032'": [
+  {
+   "id": "02-01671-032",
+   "add": "4007 W ARAPAHO DR",
+   "owner": "PAV HOLDINGS LLC"
+  }
+ ]
+}

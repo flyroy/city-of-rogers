@@ -1,0 +1,12 @@
+# fetched documents and anything rebuilt from their full text
+*.pdf
+*.png
+sources/hearings/*.txt
+!sources/hearings/asof.txt
+sources/hearings/index.json
+sources/hearings/items.json
+sources/hearings/events*.json
+health.md
+__pycache__/
+private/
+review/

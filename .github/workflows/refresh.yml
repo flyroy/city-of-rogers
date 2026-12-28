@@ -1,0 +1,70 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "0 11 * * 1"   # Mondays, early morning in Rogers
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.py", "template.html", "data/**", "sources/**/*.py", ".github/workflows/refresh.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url || steps.again.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Install PDF and OCR tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr
+      - name: Keep the text of city documents between runs
+        uses: actions/cache@v4
+        with:
+          path: sources/hearings/*.txt
+          key: documents-${{ github.run_id }}
+          restore-keys: documents-
+      - name: Fetch and build
+        run: python3 update.py
+      - name: Save the new data and page
+        run: |
+          git config user.name "rogers-page bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site sources data
+          git diff --cached --quiet || git commit -qm "refresh $(date -u +%F)"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main
+      - name: Source health
+        if: always()
+        run: |
+          n=$(gh issue list --state open --search "Source health in:title" --json number --jq '.[0].number')
+          if [ -s health.md ]; then
+            if [ -n "$n" ]; then gh issue comment "$n" -F health.md; else gh issue create -t "Source health" -F health.md; fi
+          elif [ -n "$n" ] && [ "${{ job.status }}" = success ]; then gh issue close "$n" -c "All sources worked."; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: site }
+      - id: pages
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 60
+      - id: again
+        if: steps.pages.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: Alert if the run failed
+        if: failure()
+        run: gh issue create -t "Refresh failed $(date -u +%F)" -b "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. The page still shows the last good version."
