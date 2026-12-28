@@ -1,9 +1,14 @@
 """Find places named in agenda text using City of Rogers GIS; US Census geocoder as fallback.
 Rule: a pin only for a full number + whole street name match. Anything looser says so."""
-import json,re,math,difflib,urllib.request,urllib.parse,os
+import json,re,math,difflib,urllib.request,urllib.parse,os,time
 P='https://gis.rogersar.gov/gis/rest/services/Public/PublicWebServices/MapServer/'
-def get(u,data=None):
-    return json.load(urllib.request.urlopen(urllib.request.Request(u,data=data,headers={'User-Agent':'Mozilla/5.0'}),timeout=60))
+def get(u,data=None,tries=4):
+    "the city's map server sometimes times out, so try again before giving up"
+    for n in range(tries):
+        try: return json.load(urllib.request.urlopen(urllib.request.Request(u,data=data,headers={'User-Agent':'Mozilla/5.0'}),timeout=60))
+        except Exception:
+            if n==tries-1: raise
+            time.sleep(15*(n+1))
 SUF={'ROAD':'RD','RD':'RD','STREET':'ST','ST':'ST','DRIVE':'DR','DR':'DR','BOULEVARD':'BLVD','BLVD':'BLVD','PLACE':'PL','PL':'PL','AVENUE':'AVE','AVE':'AVE','COURT':'CT','CT':'CT','CIRCLE':'CIR','CIR':'CIR','LANE':'LN','LN':'LN','TRAIL':'TRL','TRL':'TRL','PARKWAY':'PKWY','PKWY':'PKWY','TERRACE':'TER','TER':'TER','LOOP':'LOOP','WAY':'WAY','HIGHWAY':'HWY','HWY':'HWY'}
 DIR={'N':'N','S':'S','E':'E','W':'W','NORTH':'N','SOUTH':'S','EAST':'E','WEST':'W','SE':'','SW':'','NE':'','NW':''}
 def key(name):
